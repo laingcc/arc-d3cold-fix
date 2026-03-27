@@ -76,8 +76,13 @@ This will:
 
 ### 4. Test
 
-Shut down fully (not reboot), power back on. If the fix is working you should
-get video on first try.
+Shut down fully and power back on. If the fix is working you should get video
+on first try.
+
+Note: on most platforms this issue only manifests after a full power-off, since
+a reboot keeps PCIe slot power continuous. However, some boards (particularly
+older ones) reset PCIe slot power during reboot as well, in which case you will
+see the failure on reboot too. The fix covers both cases.
 
 ## Notes
 
